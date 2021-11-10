@@ -1,1 +1,1 @@
-dqawdwfg
+# Arduino Nano vezérlésű, szervohajtásos robotkar felhasználói dokumentáció.
