@@ -203,3 +203,7 @@ void loop(){
 
 ## Fellépő hibák a tesztelés során:
 Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben túl nagy sebességgel mozgattam a kart, kilendült egyensúlyából és elrepült. Ezért rögzítenem kellett egy nehezebb laphoz, hogy ez ne forduljon elő. A következő hiba amivel szembe találtam magam, ha a kar túlságosan távolra nyúlik ki ( a jobb oldali szervo túlságosan kitér) akkor a robot nem tud elfordulni az alapjához képest, mivel leér a szerkezet forgó része az álló részhez. A harmadik hiba hogy a szerkezet nagyon zavarérzékeny a breadboard-os dugaszolós érintkezők miatt. Szerelhetőség szempontja miatt választottam ezt a megoldást, így ezen nem tudok sajnos segíteni. A legfőbb hiba ami a legtöbb időt igényelte a robotkar értékelhetetlen összeszerelési útmutatója, illetve az alkatrészek hiánya a kész csomagból, melyeket utólag kellett beszereznem.
+
+## Források, alkatrész elérhetőségek:
+[Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
+[Elektronika](https://www.hestore.hu/),
