@@ -64,7 +64,7 @@ Servo bal;
 //Motor pozíciók
 int motorPoz=0;
 void setup(){
-  //Motor bementijelek definiálása PIN(3-5-6-9)
+  //Motor bementijelek definiálása PIN(3-4-5-6)
   jobb.attach(6);
   also.attach(4);
   felso.attach(5);
@@ -152,6 +152,7 @@ int bluetoothRx = 11; // Bluetooth RXD a 11es kimenetre.
 SoftwareSerial bluetooth(bluetoothTx, bluetoothRx);
 
 void setup(){
+//Motor bementijelek definiálása PIN(3-5-6-9)
   felso.attach(3); 
   also.attach(5);
   jobb.attach(6);
