@@ -11,7 +11,8 @@ Arduino vagy Raspberry Pi alapú mikroelektromechanikai rendszer létrehozása.
 
 ## Tervezési fázis:
 Az első gondolat egy ipari robotkar kicsinyített mása volt. Ennek megépítése és programozása, illetve vezérlése. A projeckt 2db [Arduino Nano](https://store.arduino.cc/products/arduino-nano) chip működtetésével, USB táplálással működik. A két chip két különböző programot tartalmaz. A telefonnal való kapcsolódáshoz szükség volt egy [HC-05 bluetooth modulra](https://www.theengineeringprojects.com/2019/10/hc-05-bluetooth-module-pinout-datasheet-features-applications.html). Azért a HC-05ös modulra esett a választásom, mivel ebben a feladatban nem volt szükség a master-slave kapcsolat felcserélésére. A [robotkart](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020) lézer vágva, lapra szerelten szereztem be. 
-
+## A futási környezet:
+[Arduino IDE 1.8.16](https://www.arduino.cc/en/software) futtatására alkalmas operációs rendszer (min. Windows7).
 ## A fejlesztői környezet:
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
