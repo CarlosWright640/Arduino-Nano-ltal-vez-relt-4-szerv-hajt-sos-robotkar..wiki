@@ -15,6 +15,9 @@ Az első gondolat egy ipari robotkar kicsinyített mása volt. Ennek megépíté
 ## A fejlesztői környezet:
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
+## Kapcsolási rajzok, alkatrészek jellemzői:
+
+
 ## Az algoritmusok és a kódok:
 ### Automatikus program
 Az első Arduino Nano egy automatikus, előre meghatározott mozgási program lefutásáért felelős. A kar alap helyzetéből kiindulva elfordul, felveszi a kijelölt munkadarabot, majd azt a véghelyzetébe egy tárolóba helyezi el. Ez a program ciklikusan ismétlődik az indítástól a leállásig végtelenszer. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére. A motorok elhelyezkedésük szerint lettek elnevezve.
@@ -178,3 +181,6 @@ void loop(){
 ```
 
 </details>
+
+## Fellépő hibák a tesztelés során:
+Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben túl nagy sebességgel mozgattam a kart, kilendült egyensúlyából és elrepült. Ezért rögzítenem kellett egy nehezebb laphoz, hogy ez ne forduljon elő. A következő hiba amivel szembe találtam magam, ha a kar túlságosan távolra nyúlik ki ( a jobb oldali szervo túlságosan kitér) akkor a robot nem tud elfordulni az alapjához képest, mivel leér a szerkezet forgó része az álló részhez. A harmadik hiba hogy a szerkezet nagyon zavarérzékeny a breadboard-os dugaszolós érintkezők miatt. Szerelhetőség szempontja miatt választottam ezt a megoldást így ezen nem tudok sajnos segíteni.
