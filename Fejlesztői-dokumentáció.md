@@ -100,72 +100,75 @@ void loop(){
     felso.write(30);
 }
 ```
-
-<details>
+</details>
 
 ### Telefonos vezérlésű program
 
-Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második Nano, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a Bluethoot kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban.
+Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második Nano, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a Bluethoot kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve.
 
 <details>
-  <summary>Automatikus mozgás kódja</summary>
+  <summary>Telefonos irányítás kódja</summary>
 
 ```
 #include <SoftwareSerial.h>
 #include <Servo.h>
 
-Servo myservo1, myservo2, myservo3, myservo4; // servo name
+Servo felso, also, jobb, bal; // Motor nevek
 
-int bluetoothTx = 10; // bluetooth tx to 10 pin
-int bluetoothRx = 11; // bluetooth rx to 11 pin
+int bluetoothTx = 10; // Bluetooth TXD a 10es kimenetre.
+int bluetoothRx = 11; // Bluetooth RXD a 11es kimenetre.
 
 SoftwareSerial bluetooth(bluetoothTx, bluetoothRx);
 
 void setup(){
-  myservo1.attach(3); // attach servo signal wire to pin 9
-  myservo2.attach(5);
-  myservo3.attach(6);
-  myservo4.attach(9);
-//Setup usb serial connection to computer
+  felso.attach(3); 
+  also.attach(5);
+  jobb.attach(6);
+  bal.attach(9);
+//USB soros kapcsolata a számítógéppel.
   Serial.begin(9600);
-//Setup Bluetooth serial connection to android
+//Bluetooth soros kapcsolata androidon.
   bluetooth.begin(9600);
 }
 
 void loop(){
 
-//Read from bluetooth and write to usb serial
+//Átvitel a Bluetooth és az USB között.
   if(bluetooth.available()>=2 ){
     unsigned int servopos = bluetooth.read();
     unsigned int servopos1 = bluetooth.read();
     unsigned int realservo = (servopos1 *256) + servopos;
     Serial.println(realservo);
+	//Felső motor mozgatása.
     if (realservo >= 1000 &&realservo <1180) {
       int servo1 = realservo;
       servo1 = map(servo1, 1000, 1180, 0, 180);
-      myservo1.write(servo1);
+      felso.write(servo1);
       Serial.println("Servo 1 ON");
       delay(10);
     }
+	//Alsó motor mozgatása.
     if (realservo >= 2000 &&realservo <2180) {
       int servo2 = realservo;
       servo2 = map(servo2, 2000, 2180, 0, 180);
-      myservo2.write(servo2);
+      also.write(servo2);
       Serial.println("Servo 2 ON");
       delay(10);
     }
+	//Jobb oldali motor mozgatása.
     if (realservo >= 3000 &&realservo <3180) {
       int servo3 = realservo;
       servo3 = map(servo3, 3000, 3180, 0, 180);
-      myservo3.write(servo3);
+      jobb.write(servo3);
       Serial.println("Servo 3 ON");
       delay(10);
     }
+	//Bal oldali motor mozgatása.
     if (realservo >= 4000&&realservo <4180) {
       int servo4 = realservo;
       servo4 = realservo;
       servo4 = map(servo4, 4000, 4180, 0, 180);
-      myservo4.write(servo4);
+      bal.write(servo4);
       Serial.println("Servo 4 ON");
       delay(10);
     }
@@ -174,4 +177,4 @@ void loop(){
 
 ```
 
-<details>
+</details>
