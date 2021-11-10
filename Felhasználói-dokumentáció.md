@@ -15,5 +15,5 @@ A roboton található kapcsoló elbillentése a megfelelő irányba. Ha az autom
 * Hosszú időtartamú használat után a csavarok kilazulhatnak, ezáltal széteshet a szerkezet.
 * A robotkar túl nagy sebességű mozgatás hatására sérülhet, elrepedhet/eltörhet.
 ## Működési minta:
-[Automatikus működés videó]()
-[Telefonos vezérlés videó]()
+* [Automatikus működés videó]()
+* [Telefonos vezérlés videó]()
