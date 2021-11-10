@@ -16,7 +16,19 @@ Az első gondolat egy ipari robotkar kicsinyített mása volt. Ennek megépíté
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
 ## Kapcsolási rajzok, alkatrészek jellemzői:
+<details>
+  <summary>Automatikus mozgás kapcsolási rajza</summary>
 
+![alt text](https://i.postimg.cc/htL4sZZM/alap2.jpg)
+
+</details>
+
+<details>
+  <summary>Bluetooth modulos kapcsolási rajz</summary>
+
+![alt text](https://i.postimg.cc/KjLGk0d6/bluethoots.jpg)
+
+</details>
 
 ## Az algoritmusok és a kódok:
 ### Automatikus program
