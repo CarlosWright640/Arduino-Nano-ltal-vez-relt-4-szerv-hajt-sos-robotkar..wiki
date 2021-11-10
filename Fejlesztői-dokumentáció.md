@@ -17,9 +17,9 @@ Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.ardui
 
 ## Kapcsolási rajzok, alkatrészek jellemzői:
 <details>
-  <summary>Robotkar összeszerelési útmutatója</summary>
+  <summary>Motorok elhelyezkedése a robotkaron</summary>
 
-![alt text](https://i.postimg.cc/htL4sZZM/alap2.jpg)
+![alt text]()
 
 </details>
 
