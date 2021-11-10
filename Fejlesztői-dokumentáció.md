@@ -19,7 +19,7 @@ Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.ardui
 <details>
   <summary>Motorok elhelyezkedése a robotkaron</summary>
 
-![alt text]()
+![alt text](https://i.postimg.cc/VvqjBQp1/Motorok-elhelyezked-se.png)
 
 </details>
 
