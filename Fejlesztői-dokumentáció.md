@@ -217,3 +217,16 @@ Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben
 ## Források, alkatrész elérhetőségek:
 [Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
 [Elektronika](https://www.hestore.hu/),
+
+## Fejlesztési lehetőségek:
+* A manuális vezérlése potméterekkel.
+* A két Nano-s vezérlés lecserélése Arduino UNO-ra.
+* A két program átültetése egy Arduino chipbe.
+
+## Szerző:
+* Név: Rádli Dorián
+* Neptun kód: CLQQ5R
+* E-mail: dorian.radli@gmail.com
+* Tantárgy neve: Mikroelektromechanikai rendszerek
+* Tantárgy kódja: GKNB_INTM020
+
