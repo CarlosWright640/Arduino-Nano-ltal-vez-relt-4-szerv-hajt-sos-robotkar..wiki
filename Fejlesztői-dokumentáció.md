@@ -18,13 +18,13 @@ Periféria igények: Egér, Billentyűzet.
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
 ## Felhasznált elemek:
-* [Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
-* [Próbapanel](https://www.hestore.hu/prod_10035535.html),
-* [Arduino Nano](https://www.hestore.hu/prod_10042272.html),
-* [HC-05 Bluetooth Modul](https://www.hestore.hu/prod_10035562.html),
-* [Szervo Motorok](https://www.hestore.hu/prod_10031188.html),
-* [MM Szalag kábelek](https://www.hestore.hu/prod_10035721.html),
-* [MF Szalag kábelek](https://www.hestore.hu/prod_10035720.html),
+* [Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020)
+* [Próbapanel](https://www.hestore.hu/prod_10035535.html)
+* [Arduino Nano](https://www.hestore.hu/prod_10042272.html)
+* [HC-05 Bluetooth Modul](https://www.hestore.hu/prod_10035562.html)
+* [Szervo Motorok](https://www.hestore.hu/prod_10031188.html)
+* [MM Szalag kábelek](https://www.hestore.hu/prod_10035721.html)
+* [MF Szalag kábelek](https://www.hestore.hu/prod_10035720.html)
 
 ## A motorok elhelyezkedése:
 A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van így mivel túlfeszítés esetén az alkatrészek könnyen eltörhetnek.
