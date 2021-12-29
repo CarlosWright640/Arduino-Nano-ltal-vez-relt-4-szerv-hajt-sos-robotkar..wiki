@@ -15,7 +15,7 @@ A robot működését a kapcsolóval tudjuk befolyásolni, melynek két állása
 * Hosszú időtartamú használat után a csavarok kilazulhatnak, ezáltal széteshet a szerkezet.
 * A robotkar túl nagy sebességű mozgatás hatására sérülhet, elrepedhet/eltörhet.
 
-##Applikációs hibák:
+## Applikációs hibák:
 * BrokenPipe: Ellenőrizze a HC-05-ös modul csatlakozásait, a Nano-t NE USB-n keresztül táplálja, hanem külső áramforrással.
 * Connection Lost: Ellenőrizze a telefon és a HC-05 kapcsolatát, újra csatlakozást igényel a rendszer.
 
