@@ -25,6 +25,7 @@ Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.ardui
 * [Szervo Motorok](https://www.hestore.hu/prod_10031188.html)
 * [MM Szalag kábelek](https://www.hestore.hu/prod_10035721.html)
 * [MF Szalag kábelek](https://www.hestore.hu/prod_10035720.html)
+* [Kapcsoló](https://www.hestore.hu/prod_10028127.html)
 
 ## A motorok elhelyezkedése:
 A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van így mivel túlfeszítés esetén az alkatrészek könnyen eltörhetnek.
