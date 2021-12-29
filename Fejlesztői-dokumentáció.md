@@ -40,21 +40,21 @@ A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van �
 
 A projekt több részre széjjel bontható, lehet csak automatikus mozgású, lehet csak telefonnal vezérelhető, illetve lehet ezeknek a kombinációja. Ahhoz hogy ezeket a lehetőségeket elérjük különböző kapcsolásokra és különböző programokra van szükség, melyek itt láthatók:
 <details>
-  <summary>Automatikus mozgás működési vázlata</summary>
+  <summary>Automatikus vezérlés működési vázlata</summary>
 
 ![alt text](https://i.postimg.cc/4Nd0gS64/68747470733a2f2f692e706f7374696d672e63632f68744c34735a5a4d2f616c6170322e6a7067.jpg)
 
 </details>
 
 <details>
-  <summary>Bluetooth modulos működési vázlat</summary>
+  <summary>Telefonos vezérlés működési vázlat</summary>
 
 ![alt text](https://i.postimg.cc/gc471W6B/68747470733a2f2f692e706f7374696d672e63632f4b6a4c476b3064362f626c756574686f6f74732e6a7067.jpg)
 
 </details>
 
 <details>
-  <summary>Az összetett rendszer működési vázlata</summary>
+  <summary>Az összetett vezérlés működési vázlata</summary>
 
 ![alt text](https://i.postimg.cc/pdpV5CMP/kapcsolhat.png)
 
@@ -64,7 +64,7 @@ A projekt több részre széjjel bontható, lehet csak automatikus mozgású, le
 ### Automatikus program
 Az első programrész egy automatikus, előre meghatározott mozgási program lefutásáért felelős. A kar alap helyzetéből kiindulva elfordul, felveszi a kijelölt munkadarabot, majd azt a véghelyzetébe egy tárolóba helyezi el. Ez a program ciklikusan ismétlődik az indítástól a leállásig végtelenszer. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére. A motorok elhelyezkedésük szerint lettek elnevezve.
 <details>
-  <summary>Automatikus mozgás kódja</summary>
+  <summary>Automatikus vezérlés kódja</summary>
 
 ```
 #include <Servo.h>
@@ -152,7 +152,7 @@ void loop(){
 Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második kapcsolás, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a bluetooth kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve.
 
 <details>
-  <summary>Telefonos irányítás kódja</summary>
+  <summary>Telefonos vezérlés kódja</summary>
 
 ```
 #include <SoftwareSerial.h>
@@ -230,7 +230,7 @@ void loop(){
 A végleges program amely bemutatásra is kerül, az előző két programnak az összekötése. Egy két állású kapcsolóval képesek vagyunk kapcsolni a robotkart a két programrész között. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve.
 
 <details>
-  <summary>Az összetett irányítás kódja</summary>
+  <summary>Az összetett vezérlés kódja</summary>
 
 ```
 #include <SoftwareSerial.h>
