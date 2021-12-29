@@ -376,6 +376,9 @@ Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben
 [Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
 [Elektronika](https://www.hestore.hu/),
 
+## Működési vázlat, szimuláció online
+A működési vázlatok nagy részét online raktam össze a [TinkerCad](https://www.tinkercad.com/dashboard?type=circuits&collection=designs) nevű weboldalon. Nagyon sok alkatrészt, eszközt és alapkapcsolást tartalmaz az oldal, kódokkal együtt. Remek szimulációs lehetőséget biztosít a legelső tesztelésekhez.
+
 ## Fejlesztési lehetőségek:
 * A manuális vezérlése potméterekkel.
 * Más, bonyolultabb automatikus kapcsolás készítése.
