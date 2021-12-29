@@ -185,14 +185,14 @@ void loop(){
 
 * Összetett, kapcsolható vezérlés
 <details>
-  <summary>Az összetett rendszer működési vázlata</summary>
+  <summary>Az összetett vezérlés működési vázlata</summary>
 
 ![alt text](https://i.postimg.cc/pdpV5CMP/kapcsolhat.png)
 
 </details>
 
 <details>
-  <summary>Az összetett irányítás kódja</summary>
+  <summary>Az összetett vezérlés kódja</summary>
 
 ```
 #include <SoftwareSerial.h>
