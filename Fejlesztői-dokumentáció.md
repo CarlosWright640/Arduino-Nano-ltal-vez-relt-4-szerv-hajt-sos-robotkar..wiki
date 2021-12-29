@@ -26,25 +26,25 @@ A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van �
 
 </details>
 
-## Kapcsolási rajzok, alkatrészek jellemzői:
+## Működési vázlatok, jellemzők:
 
 A projekt több részre széjjel bontható, lehet csak automatikus mozgású, lehet csak telefonnal vezérelhető, illetve lehet ezeknek a kombinációja. Ahhoz hogy ezeket a lehetőségeket elérjük különböző kapcsolásokra és különböző programokra van szükség, melyek itt láthatók:
 <details>
-  <summary>Automatikus mozgás kapcsolási rajza</summary>
+  <summary>Automatikus mozgás működési vázlata</summary>
 
 ![alt text](https://i.postimg.cc/htL4sZZM/alap2.jpg)
 
 </details>
 
 <details>
-  <summary>Bluetooth modulos kapcsolási rajz</summary>
+  <summary>Bluetooth modulos működési vázlat</summary>
 
 ![alt text](https://i.postimg.cc/KjLGk0d6/bluethoots.jpg)
 
 </details>
 
 <details>
-  <summary>A teljes rendszer kapcsolási rajza</summary>
+  <summary>Az összetett rendszer működési vázlata</summary>
 
 ![alt text]()
 
