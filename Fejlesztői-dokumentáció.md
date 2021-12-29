@@ -17,13 +17,14 @@ Periféria igények: Egér, Billentyűzet.
 ## A fejlesztői környezet:
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
-## Kapcsolási rajzok, alkatrészek jellemzői:
+## A motorok elhelyezkedése:
 <details>
   <summary>Motorok elhelyezkedése a robotkaron</summary>
 
 ![alt text](https://i.postimg.cc/VvqjBQp1/Motorok-elhelyezked-se.png)
 
 </details>
+## Kapcsolási rajzok, alkatrészek jellemzői:
 A projekt több részre széjjel bontható, lehet csak Automatikus mozgású, lehet csak telefonnal vezérelhető, illetve lehet ezeknek a kombinációja. Ahhoz hogy ezeket a lehetőségeket elérjük különböző kapcsolásokra és különböző programokra van szükség, melyek itt láthatók:
 <details>
   <summary>Automatikus mozgás kapcsolási rajza</summary>
