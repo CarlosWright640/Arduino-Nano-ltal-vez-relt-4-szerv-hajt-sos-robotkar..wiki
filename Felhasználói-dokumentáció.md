@@ -17,3 +17,12 @@ A roboton található kapcsoló elbillentése a megfelelő irányba. Ha az autom
 ## Működési minta:
 * [Automatikus működés videó]()
 * [Telefonos vezérlés videó]()
+
+## Szerző:
+* Név: Rádli Dorián
+* Neptun kód: CLQQ5R
+* E-mail: dorian.radli@gmail.com
+* Tantárgy neve: Mikroelektromechanikai rendszerek
+* Tantárgy kódja: GKNB_INTM020
+* Oktató neve: Kajdocsi László
+
