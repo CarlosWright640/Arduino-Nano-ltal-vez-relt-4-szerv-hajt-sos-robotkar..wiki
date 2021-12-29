@@ -215,6 +215,7 @@ void loop(){
 
 </details>
 ## Az applikáció
+
 Az applikáció nem saját kezűleg tervezett, csupán összehangolható a rendszerrel. A legtöbb telefonos robotvezérlő applikáció sajnálatos módon nem működik, az esetek 95%-ban kifagynak a csatlakozást követően. Az általam talált program a Creative Elektrrnics névre hallgat. Letisztult képpel tényleg csak a lényeget tartalmazza, a 4 motor 4 vezérlő csúszkáját, illetve azt, hogy az adott csúszka hány foknál tart. Az applikáció felépítése:
 
 <details>
