@@ -24,7 +24,9 @@ Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.ardui
 ![alt text](https://i.postimg.cc/VvqjBQp1/Motorok-elhelyezked-se.png)
 
 </details>
+
 ## Kapcsolási rajzok, alkatrészek jellemzői:
+
 A projekt több részre széjjel bontható, lehet csak Automatikus mozgású, lehet csak telefonnal vezérelhető, illetve lehet ezeknek a kombinációja. Ahhoz hogy ezeket a lehetőségeket elérjük különböző kapcsolásokra és különböző programokra van szükség, melyek itt láthatók:
 <details>
   <summary>Automatikus mozgás kapcsolási rajza</summary>
