@@ -9,6 +9,7 @@ Egy 4 szervohajtásos robotkar automatikus mozgásának programozása vagy a rob
 
 **Működési vázlatok és programok:
 *Automatikus működés:
+<details>
   <summary>Automatikus mozgás működési vázlata</summary>
 
 ![alt text](https://i.postimg.cc/4Nd0gS64/68747470733a2f2f692e706f7374696d672e63632f68744c34735a5a4d2f616c6170322e6a7067.jpg)
