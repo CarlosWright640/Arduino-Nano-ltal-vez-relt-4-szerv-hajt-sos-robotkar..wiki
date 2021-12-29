@@ -139,7 +139,7 @@ void loop(){
 
 ### Telefonos vezérlésű program
 
-Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második kapcsolás, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a bluetooth kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve. A telefonos programban  
+Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második kapcsolás, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a bluetooth kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve.
 
 <details>
   <summary>Telefonos irányítás kódja</summary>
@@ -210,6 +210,146 @@ void loop(){
     }
   }
 }
+
+```
+
+</details>
+
+
+### Az összetett, kapcsolható program
+A végleges program amely bemutatásra is kerül, az előző két programnak az összekötése. Egy két állású kapcsolóval képesek vagyunk kapcsolni a robotkart a két programrész között. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve.
+
+<details>
+  <summary>Az összetett irányítás kódja</summary>
+
+```
+#include <SoftwareSerial.h>
+#include <Servo.h>
+
+Servo myservo1, myservo2, myservo3, myservo4; // servo name
+
+int bluetoothTx = 10; // bluetooth tx to 10 pin
+int bluetoothRx = 11; // bluetooth rx to 11 pin
+
+SoftwareSerial bluetooth(bluetoothTx, bluetoothRx);
+
+const int buttonPin = 2;
+int buttonState = 0;
+
+void setup() {
+  pinMode(buttonPin, INPUT);
+  myservo1.attach(3); //Alsó motor
+  myservo2.attach(5); //Bal motor
+  myservo3.attach(6); //JObb
+  myservo4.attach(8); //FEJ
+  //Setup usb serial connection to computer
+  Serial.begin(9600);
+//Setup Bluetooth serial connection to android
+  bluetooth.begin(9600);
+}
+
+void loop() {
+  // read the state of the pushbutton value:
+  buttonState = digitalRead(buttonPin);
+  // check if the pushbutton is pressed. If it is, the buttonState is HIGH:
+  if (buttonState == HIGH) {
+    //Read from bluetooth and write to usb serial
+    if(bluetooth.available()>=2 ){
+    unsigned int servopos = bluetooth.read();
+    unsigned int servopos1 = bluetooth.read();
+    unsigned int realservo = (servopos1 *256) + servopos;
+    Serial.println(realservo);
+    if (realservo >= 1000 &&realservo <1180) {
+      int servo1 = realservo;
+      servo1 = map(servo1, 1000, 1180, 0, 180);
+      myservo1.write(servo1);
+      Serial.println("Servo 1 ON");
+      delay(10);
+    }
+    if (realservo >= 2000 &&realservo <2180) {
+      int servo2 = realservo;
+      servo2 = map(servo2, 2000, 2180, 0, 180);
+      myservo2.write(servo2);
+      Serial.println("Servo 2 ON");
+      delay(10);
+    }
+    if (realservo >= 3000 &&realservo <3180) {
+      int servo3 = realservo;
+      servo3 = map(servo3, 3000, 3180, 0, 180);
+      myservo3.write(servo3);
+      Serial.println("Servo 3 ON");
+      delay(10);
+    }
+    if (realservo >= 4000&&realservo <4180) {
+      int servo4 = realservo;
+      servo4 = realservo;
+      servo4 = map(servo4, 4000, 4180, 0, 180);
+      myservo4.write(servo4);
+      Serial.println("Servo 4 ON");
+      delay(10);
+   }
+   }
+ }else {
+    //Alaphelyzet
+    myservo1.write(0);
+    myservo2.write(150);
+    myservo3.write(160);
+    myservo4.write(100);
+    delay(2500);
+  //1. Irányba fordul.
+    delay(2500);
+    myservo1.write(90);
+    myservo2.write(150);
+    myservo3.write(160);
+    myservo4.write(30);
+//2. Lenyúl a blokkért.
+    delay(2500);
+    myservo1.write(90);
+    myservo2.write(150);
+    myservo3.write(70);
+    myservo4.write(30);
+//3.Megfogja a blokkot.
+    delay(1000);
+    myservo4.write(100);
+    delay(1000);
+//4. Felemeli a blokkot.
+    myservo1.write(90);
+    myservo2.write(150);
+    myservo3.write(70);
+    myservo4.write(100);
+    delay(2500);
+//5. Elfordul
+    myservo1.write(90);
+    myservo2.write(150);
+    myservo3.write(160);
+    myservo4.write(100);
+    delay(2500);
+//6. Tartja a blokkot.
+    myservo1.write(180);
+    myservo2.write(150);
+    myservo3.write(160);
+    myservo4.write(100);
+    delay(2500);
+//7. Helyére emeli a blokkot.
+    myservo1.write(180);
+    myservo2.write(150);
+    myservo3.write(100);
+    myservo4.write(100);
+    delay(2500);
+//8. Ledobja a blokkot.
+    myservo1.write(180);
+    myservo2.write(150);
+    myservo3.write(100);
+    myservo4.write(20);
+    delay(1000);
+//9.Alaphelyzet.
+    myservo1.write(0);
+    myservo2.write(150);
+    myservo3.write(160);
+    myservo4.write(30);
+ }
+}
+
 
 ```
 
