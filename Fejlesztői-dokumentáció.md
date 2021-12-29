@@ -17,6 +17,8 @@ Periféria igények: Egér, Billentyűzet.
 ## A fejlesztői környezet:
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
+## Felhasznált elemek:
+* 
 ## A motorok elhelyezkedése:
 A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van így mivel túlfeszítés esetén az alkatrészek könnyen eltörhetnek.
 <details>
