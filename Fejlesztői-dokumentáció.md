@@ -46,7 +46,7 @@ A projekt több részre széjjel bontható, lehet csak automatikus mozgású, le
 <details>
   <summary>Az összetett rendszer működési vázlata</summary>
 
-![alt text]()
+![alt text](https://i.postimg.cc/pdpV5CMP/kapcsolhat.png)
 
 </details>
 
