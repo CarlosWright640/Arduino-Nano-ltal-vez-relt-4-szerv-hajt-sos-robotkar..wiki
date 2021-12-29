@@ -32,14 +32,14 @@ A projekt több részre széjjel bontható, lehet csak automatikus mozgású, le
 <details>
   <summary>Automatikus mozgás működési vázlata</summary>
 
-![alt text](https://i.postimg.cc/htL4sZZM/alap2.jpg)
+![alt text](https://i.postimg.cc/4Nd0gS64/68747470733a2f2f692e706f7374696d672e63632f68744c34735a5a4d2f616c6170322e6a7067.jpg)
 
 </details>
 
 <details>
   <summary>Bluetooth modulos működési vázlat</summary>
 
-![alt text](https://i.postimg.cc/KjLGk0d6/bluethoots.jpg)
+![alt text](https://i.postimg.cc/gc471W6B/68747470733a2f2f692e706f7374696d672e63632f4b6a4c476b3064362f626c756574686f6f74732e6a7067.jpg)
 
 </details>
 
