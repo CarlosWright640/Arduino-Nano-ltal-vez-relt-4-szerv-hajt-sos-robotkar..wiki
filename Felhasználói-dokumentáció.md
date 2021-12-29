@@ -7,8 +7,9 @@ Egy 4 szervohajtásos robotkar automatikus mozgásának programozása vagy a rob
 * Telefon operációs rendszere: Android
 * Szükséges applikáció: [Applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view).
 
-**Működési vázlatok és programok:
-*Automatikus működés:
+## Működési vázlatok és programok:
+
+* Automatikus működés:
 <details>
   <summary>Automatikus mozgás működési vázlata</summary>
 
@@ -98,6 +99,88 @@ void loop(){
     felso.write(30);
 }
 ```
+</details>
+
+* Telefonos vezérlés
+<details>
+  <summary>Telefonos vezérlés működési vázlat</summary>
+
+![alt text](https://i.postimg.cc/gc471W6B/68747470733a2f2f692e706f7374696d672e63632f4b6a4c476b3064362f626c756574686f6f74732e6a7067.jpg)
+
+</details>
+
+<details>
+  <summary>Telefonos irányítás kódja</summary>
+
+```
+#include <SoftwareSerial.h>
+#include <Servo.h>
+
+Servo felso, also, jobb, bal; // Motor nevek
+
+int bluetoothTx = 10; // Bluetooth TXD a 10es kimenetre.
+int bluetoothRx = 11; // Bluetooth RXD a 11es kimenetre.
+
+SoftwareSerial bluetooth(bluetoothTx, bluetoothRx);
+
+void setup(){
+//Motor bementijelek definiálása PIN(3-5-6-9)
+  felso.attach(3); 
+  also.attach(5);
+  jobb.attach(6);
+  bal.attach(9);
+//USB soros kapcsolata a számítógéppel.
+  Serial.begin(9600);
+//Bluetooth soros kapcsolata androidon.
+  bluetooth.begin(9600);
+}
+
+void loop(){
+
+//Átvitel a Bluetooth és az USB között.
+  if(bluetooth.available()>=2 ){
+    unsigned int servopos = bluetooth.read();
+    unsigned int servopos1 = bluetooth.read();
+    unsigned int realservo = (servopos1 *256) + servopos;
+    Serial.println(realservo);
+	//Felső motor mozgatása.
+    if (realservo >= 1000 &&realservo <1180) {
+      int servo1 = realservo;
+      servo1 = map(servo1, 1000, 1180, 0, 180);
+      felso.write(servo1);
+      Serial.println("Servo 1 ON");
+      delay(10);
+    }
+	//Alsó motor mozgatása.
+    if (realservo >= 2000 &&realservo <2180) {
+      int servo2 = realservo;
+      servo2 = map(servo2, 2000, 2180, 0, 180);
+      also.write(servo2);
+      Serial.println("Servo 2 ON");
+      delay(10);
+    }
+	//Jobb oldali motor mozgatása.
+    if (realservo >= 3000 &&realservo <3180) {
+      int servo3 = realservo;
+      servo3 = map(servo3, 3000, 3180, 0, 180);
+      jobb.write(servo3);
+      Serial.println("Servo 3 ON");
+      delay(10);
+    }
+	//Bal oldali motor mozgatása.
+    if (realservo >= 4000&&realservo <4180) {
+      int servo4 = realservo;
+      servo4 = realservo;
+      servo4 = map(servo4, 4000, 4180, 0, 180);
+      bal.write(servo4);
+      Serial.println("Servo 4 ON");
+      delay(10);
+    }
+  }
+}
+
+```
+
 </details>
 
 
