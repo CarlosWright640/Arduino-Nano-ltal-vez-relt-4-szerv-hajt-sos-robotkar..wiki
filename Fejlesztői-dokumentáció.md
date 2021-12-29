@@ -214,7 +214,8 @@ void loop(){
 ```
 
 </details>
-## Az applikáció
+
+### Az applikáció
 
 Az applikáció nem saját kezűleg tervezett, csupán összehangolható a rendszerrel. A legtöbb telefonos robotvezérlő applikáció sajnálatos módon nem működik, az esetek 95%-ban kifagynak a csatlakozást követően. Az általam talált program a Creative Elektrrnics névre hallgat. Letisztult képpel tényleg csak a lényeget tartalmazza, a 4 motor 4 vezérlő csúszkáját, illetve azt, hogy az adott csúszka hány foknál tart. Az applikáció felépítése:
 
@@ -227,7 +228,7 @@ Az applikáció nem saját kezűleg tervezett, csupán összehangolható a rends
 
 
 ## Fellépő hibák a tesztelés során:
-Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben túl nagy sebességgel mozgattam a kart, kilendült egyensúlyából és elrepült. Ezért rögzítenem kellett egy nehezebb laphoz, hogy ez ne forduljon elő. A következő hiba amivel szembe találtam magam, ha a kar túlságosan távolra nyúlik ki ( a jobb oldali szervo túlságosan kitér) akkor a robot nem tud elfordulni az alapjához képest, mivel leér a szerkezet forgó része az álló részhez. A harmadik hiba hogy a szerkezet nagyon zavarérzékeny a breadboard-os dugaszolós érintkezők miatt. Szerelhetőség szempontja miatt választottam ezt a megoldást, így ezen nem tudok sajnos segíteni. A legfőbb hiba ami a legtöbb időt igényelte a robotkar értékelhetetlen összeszerelési útmutatója, illetve az alkatrészek hiánya a kész csomagból, melyeket utólag kellett beszereznem.
+Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben túl nagy sebességgel mozgattam a kart, kilendült egyensúlyából és elrepült. Ezért rögzítenem kellett egy nehezebb laphoz, hogy ez ne forduljon elő. A következő hiba amivel szembe találtam magam, ha a kar túlságosan távolra nyúlik ki ( a jobb oldali szervo túlságosan kitér) akkor a robot nem tud elfordulni az alapjához képest, mivel leér a szerkezet forgó része az álló részhez. A harmadik hiba hogy a szerkezet nagyon zavarérzékeny a breadboard-os dugaszolós érintkezők miatt. Szerelhetőség szempontja miatt választottam ezt a megoldást, így ezen nem tudok sajnos segíteni. A legfőbb hiba ami a legtöbb időt igényelte a robotkar értékelhetetlen összeszerelési útmutatója, illetve az alkatrészek hiánya a kész csomagból, melyeket utólag kellett beszereznem. Továbbá a legfontosabb említésre méltó dolog, hogy az áramkör teljesen máshogy működik egy külső akkumulátorral, illetve ha USB-n keresztül tápláljuk meg. USB-s megtáplálás esetén a HC-05ös modul nem képes stabil kapcsolatba lépni a telefonnal, ez egy gyári hibája a chipnek.
 
 ## Források, alkatrész elérhetőségek:
 [Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
@@ -235,8 +236,8 @@ Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben
 
 ## Fejlesztési lehetőségek:
 * A manuális vezérlése potméterekkel.
-* A két Nano-s vezérlés lecserélése Arduino UNO-ra.
-* A két program átültetése egy Arduino chipbe.
+* Más, bonyolultabb automatikus kapcsolás készítése.
+
 
 ## Szerző:
 * Név: Rádli Dorián
@@ -244,4 +245,5 @@ Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben
 * E-mail: dorian.radli@gmail.com
 * Tantárgy neve: Mikroelektromechanikai rendszerek
 * Tantárgy kódja: GKNB_INTM020
+* Oktató neve: Kajdocsi László
 
