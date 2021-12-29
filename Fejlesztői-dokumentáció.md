@@ -226,13 +226,14 @@ A végleges program amely bemutatásra is kerül, az előző két programnak az 
 #include <SoftwareSerial.h>
 #include <Servo.h>
 
-Servo myservo1, myservo2, myservo3, myservo4; // servo name
+Servo myservo1, myservo2, myservo3, myservo4; // szervo nevek
 
-int bluetoothTx = 10; // bluetooth tx to 10 pin
-int bluetoothRx = 11; // bluetooth rx to 11 pin
+int bluetoothTx = 10; // bluetooth tx lába a 10-es pinre.
+int bluetoothRx = 11; // bluetooth rx lába a 11-es pinre.
 
 SoftwareSerial bluetooth(bluetoothTx, bluetoothRx);
 
+//A gomb létrehozása bemenetként a 2-es pinen.
 const int buttonPin = 2;
 int buttonState = 0;
 
@@ -240,20 +241,20 @@ void setup() {
   pinMode(buttonPin, INPUT);
   myservo1.attach(3); //Alsó motor
   myservo2.attach(5); //Bal motor
-  myservo3.attach(6); //JObb
-  myservo4.attach(8); //FEJ
-  //Setup usb serial connection to computer
+  myservo3.attach(6); //Jobb motor
+  myservo4.attach(8); //Felső motor
+  //USB kapcsolódás
   Serial.begin(9600);
-//Setup Bluetooth serial connection to android
+//Telefonos android kapcsolódás
   bluetooth.begin(9600);
 }
 
 void loop() {
-  // read the state of the pushbutton value:
+  //A gomb állásának olvasása
   buttonState = digitalRead(buttonPin);
-  // check if the pushbutton is pressed. If it is, the buttonState is HIGH:
+  // Ha a gomb feszültséget enged a 2-es pinre
   if (buttonState == HIGH) {
-    //Read from bluetooth and write to usb serial
+    //Akkor indul a telefonos vezérlés
     if(bluetooth.available()>=2 ){
     unsigned int servopos = bluetooth.read();
     unsigned int servopos1 = bluetooth.read();
@@ -290,7 +291,8 @@ void loop() {
    }
    }
  }else {
-    //Alaphelyzet
+   //Különben loopolva automatikus módon megy végig a rendszer
+  //Alaphelyzet
     myservo1.write(0);
     myservo2.write(150);
     myservo3.write(160);
