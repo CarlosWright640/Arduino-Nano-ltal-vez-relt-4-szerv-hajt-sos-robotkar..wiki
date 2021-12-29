@@ -28,7 +28,7 @@ A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van �
 
 ## Kapcsolási rajzok, alkatrészek jellemzői:
 
-A projekt több részre széjjel bontható, lehet csak Automatikus mozgású, lehet csak telefonnal vezérelhető, illetve lehet ezeknek a kombinációja. Ahhoz hogy ezeket a lehetőségeket elérjük különböző kapcsolásokra és különböző programokra van szükség, melyek itt láthatók:
+A projekt több részre széjjel bontható, lehet csak automatikus mozgású, lehet csak telefonnal vezérelhető, illetve lehet ezeknek a kombinációja. Ahhoz hogy ezeket a lehetőségeket elérjük különböző kapcsolásokra és különböző programokra van szükség, melyek itt láthatók:
 <details>
   <summary>Automatikus mozgás kapcsolási rajza</summary>
 
