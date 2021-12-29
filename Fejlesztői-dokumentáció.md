@@ -52,7 +52,7 @@ A projekt több részre széjjel bontható, lehet csak automatikus mozgású, le
 
 ## Az algoritmusok és a kódok:
 ### Automatikus program
-Az első Arduino Nano egy automatikus, előre meghatározott mozgási program lefutásáért felelős. A kar alap helyzetéből kiindulva elfordul, felveszi a kijelölt munkadarabot, majd azt a véghelyzetébe egy tárolóba helyezi el. Ez a program ciklikusan ismétlődik az indítástól a leállásig végtelenszer. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére. A motorok elhelyezkedésük szerint lettek elnevezve.
+Az első programrész egy automatikus, előre meghatározott mozgási program lefutásáért felelős. A kar alap helyzetéből kiindulva elfordul, felveszi a kijelölt munkadarabot, majd azt a véghelyzetébe egy tárolóba helyezi el. Ez a program ciklikusan ismétlődik az indítástól a leállásig végtelenszer. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére. A motorok elhelyezkedésük szerint lettek elnevezve.
 <details>
   <summary>Automatikus mozgás kódja</summary>
 
@@ -139,7 +139,7 @@ void loop(){
 
 ### Telefonos vezérlésű program
 
-Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második Nano, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a Bluethoot kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve.
+Ennek a résznek a kivitelezése sokkal nehezebb volt mint elsőre gondoltam. Először is a kapcsolást, majd a kódot kellett megalkotni. Ezután egy telefonos applikációt kellett találni, mely képes összhangban működni a rendszerrel. A második kapcsolás, egy HC-05-s chippel lett kiegészítve, így létre tudott jönni a bluetooth kapcsolat. A [telefonos applikáció](https://drive.google.com/file/d/1CMS4IN4Hxd922cu4Q6afkjA03YsoZK6r/view) kizárólag Android környezetben futtatható. Ha a kapcsolat létrejött akkor az applikációban megjelenő 4 csúszkával szabadon tudjuk mozgatni az összes motort 180 fokban. A kódolás során az Arduino beépített Servo könyvtárát használtam fel a motorok kezelésére, illetve a SoftwareSerial könyvtárat a telefonos összeköttetéshez. A motorok itt is elhelyezkedésük szerint lettek elnevezve. A telefonos programban  
 
 <details>
   <summary>Telefonos irányítás kódja</summary>
@@ -214,6 +214,16 @@ void loop(){
 ```
 
 </details>
+## Az applikáció
+Az applikáció nem saját kezűleg tervezett, csupán összehangolható a rendszerrel. A legtöbb telefonos robotvezérlő applikáció sajnálatos módon nem működik, az esetek 95%-ban kifagynak a csatlakozást követően. Az általam talált program a Creative Elektrrnics névre hallgat. Letisztult képpel tényleg csak a lényeget tartalmazza, a 4 motor 4 vezérlő csúszkáját, illetve azt, hogy az adott csúszka hány foknál tart. Az applikáció felépítése:
+
+<details>
+  <summary>Az applikáció</summary>
+
+![alt text](https://i.postimg.cc/j2yVhhpG/telefon.png)
+
+</details>
+
 
 ## Fellépő hibák a tesztelés során:
 Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben túl nagy sebességgel mozgattam a kart, kilendült egyensúlyából és elrepült. Ezért rögzítenem kellett egy nehezebb laphoz, hogy ez ne forduljon elő. A következő hiba amivel szembe találtam magam, ha a kar túlságosan távolra nyúlik ki ( a jobb oldali szervo túlságosan kitér) akkor a robot nem tud elfordulni az alapjához képest, mivel leér a szerkezet forgó része az álló részhez. A harmadik hiba hogy a szerkezet nagyon zavarérzékeny a breadboard-os dugaszolós érintkezők miatt. Szerelhetőség szempontja miatt választottam ezt a megoldást, így ezen nem tudok sajnos segíteni. A legfőbb hiba ami a legtöbb időt igényelte a robotkar értékelhetetlen összeszerelési útmutatója, illetve az alkatrészek hiánya a kész csomagból, melyeket utólag kellett beszereznem.
