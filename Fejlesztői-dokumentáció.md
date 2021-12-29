@@ -18,7 +18,14 @@ Periféria igények: Egér, Billentyűzet.
 Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.arduino.cc/en/software) nevű programozási környezetet használtam, mely C++ alapokon nyugszik. A program futtatásához a minimum követelmény a Windows 7-es operációs rendszer, én Windows 10-et használtam a project készítése folyamán. 
 
 ## Felhasznált elemek:
-* 
+* [Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
+* [Próbapanel](https://www.hestore.hu/prod_10035535.html),
+* [Arduino Nano](https://www.hestore.hu/prod_10042272.html),
+* [HC-05 Bluetooth Modul](https://www.hestore.hu/prod_10035562.html),
+* [Szervo Motor](https://www.hestore.hu/prod_10031188.html(,
+* [MM Szalag kábel](https://www.hestore.hu/prod_10035721.html),
+* [MF Szalag kábel](https://www.hestore.hu/prod_10035720.html),
+
 ## A motorok elhelyezkedése:
 A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van így mivel túlfeszítés esetén az alkatrészek könnyen eltörhetnek.
 <details>
@@ -373,10 +380,6 @@ Az applikáció nem saját kezűleg tervezett, csupán összehangolható a rends
 
 ## Fellépő hibák a tesztelés során:
 Először is a legszembetűnőbb hiba, a szerkezet stabilitása volt. Amennyiben túl nagy sebességgel mozgattam a kart, kilendült egyensúlyából és elrepült. Ezért rögzítenem kellett egy nehezebb laphoz, hogy ez ne forduljon elő. A következő hiba amivel szembe találtam magam, ha a kar túlságosan távolra nyúlik ki ( a jobb oldali szervo túlságosan kitér) akkor a robot nem tud elfordulni az alapjához képest, mivel leér a szerkezet forgó része az álló részhez. A harmadik hiba hogy a szerkezet nagyon zavarérzékeny a breadboard-os dugaszolós érintkezők miatt. Szerelhetőség szempontja miatt választottam ezt a megoldást, így ezen nem tudok sajnos segíteni. A legfőbb hiba ami a legtöbb időt igényelte a robotkar értékelhetetlen összeszerelési útmutatója, illetve az alkatrészek hiánya a kész csomagból, melyeket utólag kellett beszereznem. Továbbá a legfontosabb említésre méltó dolog, hogy az áramkör teljesen máshogy működik egy külső akkumulátorral, illetve ha USB-n keresztül tápláljuk meg. USB-s megtáplálás esetén a HC-05ös modul nem képes stabil kapcsolatba lépni a telefonnal, ez egy gyári hibája a chipnek.
-
-## Források, alkatrész elérhetőségek:
-[Robotkar](https://www.elektrobot.hu/termek.php?filename=5020.html&i=5020),
-[Elektronika](https://www.hestore.hu/),
 
 ## Működési vázlat, szimuláció online
 A működési vázlatok nagy részét online raktam össze a [TinkerCad](https://www.tinkercad.com/dashboard?type=circuits&collection=designs) nevű weboldalon. Nagyon sok alkatrészt, eszközt és alapkapcsolást tartalmaz az oldal, kódokkal együtt. Remek szimulációs lehetőséget biztosít a legelső tesztelésekhez.
