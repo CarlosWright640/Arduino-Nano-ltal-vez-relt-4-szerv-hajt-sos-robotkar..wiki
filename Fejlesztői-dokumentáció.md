@@ -22,9 +22,9 @@ Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.ardui
 * [Próbapanel](https://www.hestore.hu/prod_10035535.html),
 * [Arduino Nano](https://www.hestore.hu/prod_10042272.html),
 * [HC-05 Bluetooth Modul](https://www.hestore.hu/prod_10035562.html),
-* [Szervo Motor](https://www.hestore.hu/prod_10031188.html),
-* [MM Szalag kábel](https://www.hestore.hu/prod_10035721.html),
-* [MF Szalag kábel](https://www.hestore.hu/prod_10035720.html),
+* [Szervo Motorok](https://www.hestore.hu/prod_10031188.html),
+* [MM Szalag kábelek](https://www.hestore.hu/prod_10035721.html),
+* [MF Szalag kábelek](https://www.hestore.hu/prod_10035720.html),
 
 ## A motorok elhelyezkedése:
 A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van így mivel túlfeszítés esetén az alkatrészek könnyen eltörhetnek.
