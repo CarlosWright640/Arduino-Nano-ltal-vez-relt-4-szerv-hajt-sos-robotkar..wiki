@@ -342,9 +342,28 @@ A robot működését a kapcsolóval tudjuk befolyásolni, melynek két állása
 * BrokenPipe: Ellenőrizze a HC-05-ös modul csatlakozásait, a Nano-t NE USB-n keresztül táplálja, hanem külső áramforrással.
 * Connection Lost: Ellenőrizze a telefon és a HC-05 kapcsolatát, újra csatlakozást igényel a rendszer.
 
-## Működési minta:
-* [Automatikus működés videó]()
-* [Telefonos vezérlés videó]()
+## Képek és videók a kész robotkarról:
+
+<details>
+  <summary>A képek</summary>
+
+![alt text](https://i.postimg.cc/L88ByJj5/267543776-471105141241998-3589177639042823782-n.jpg)
+![alt text](https://i.postimg.cc/sgHPb3Jc/269750151-896412657910294-8165492518318157261-n.jpg)
+![alt text](https://i.postimg.cc/8CqRPw9f/269769874-988307572028935-619736628842994136-n.jpg)
+![alt text](https://i.postimg.cc/3wyjTzSH/269974178-981393192465035-9029257157516981150-n.jpg)
+
+</details>
+
+<details>
+  <summary>A videók</summary>
+A videók minőségéért előre is elnézést kérek.
+
+[Távirányított műküdés](https://youtu.be/wx9LytMrH1w)
+
+[Automatikus működés](https://youtu.be/yOhbuZDjphs)
+
+</details>
+
 
 ## Szerző:
 * Név: Rádli Dorián
