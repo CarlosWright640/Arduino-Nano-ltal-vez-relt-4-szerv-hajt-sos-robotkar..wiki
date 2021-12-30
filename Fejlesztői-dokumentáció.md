@@ -389,7 +389,8 @@ A működési vázlatok nagy részét online raktam össze a [TinkerCad](https:/
 * A manuális vezérlése potméterekkel.
 * Más, bonyolultabb automatikus kapcsolás készítése.
 
-## Képek a kész robotkarról:
+## Képek és videók a kész robotkarról:
+
 <details>
   <summary>A képek</summary>
 
@@ -399,6 +400,17 @@ A működési vázlatok nagy részét online raktam össze a [TinkerCad](https:/
 ![alt text](https://i.postimg.cc/3wyjTzSH/269974178-981393192465035-9029257157516981150-n.jpg)
 
 </details>
+
+<details>
+  <summary>A videók</summary>
+
+[Távirányított műküdés](https://www.facebook.com/messenger_media/?thread_id=100004645952520&attachment_id=456852132558725&message_id=mid.%24cAABa9CVl3AiEPPaVYF-C7Cs3AM5L)
+[Automatikus működés](https://www.facebook.com/messenger_media/?thread_id=100004645952520&attachment_id=311577834206799&message_id=mid.%24cAABa9CVl3AiEPPY83V-C7CscKpNa)
+
+</details>
+
+
+
 
 ## Szerző:
 * Név: Rádli Dorián
