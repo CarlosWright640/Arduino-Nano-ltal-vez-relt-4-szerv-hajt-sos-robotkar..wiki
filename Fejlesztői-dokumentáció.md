@@ -27,6 +27,9 @@ Az Arduino Nano-k felprogramozásához az [Arduino IDE 1.8.16](https://www.ardui
 * [MF Szalag kábelek](https://www.hestore.hu/prod_10035720.html)
 * [Kapcsoló](https://www.hestore.hu/prod_10028127.html)
 
+## Tápellátás, meghajtás:
+A rendszernek a lelkét egy [6V-os, 700mAh-s RC járművekhez ajánlott akkumulátor](https://i.postimg.cc/7Yg6d4g2/269789710-4663501390370465-6339628043570653303-n.jpg) adja, amely kifejezetten erős működést biztosít a robotkar számára. A robot 4 db DS7.0-ás szervo motorral van ellátva, melyek maximális végkitérése 180°.
+
 ## A motorok elhelyezkedése:
 A motorok csak bizonyos mozgási tartományban képesek mozogni, ez azért van így mivel túlfeszítés esetén az alkatrészek könnyen eltörhetnek.
 <details>
