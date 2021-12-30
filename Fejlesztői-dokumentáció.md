@@ -403,7 +403,7 @@ A működési vázlatok nagy részét online raktam össze a [TinkerCad](https:/
 
 <details>
   <summary>A videók</summary>
-
+A videók minőségéért előre is elnézést kérek.
 [Távirányított műküdés](https://youtu.be/wx9LytMrH1w)
 
 [Automatikus működés](https://youtu.be/yOhbuZDjphs)
