@@ -406,7 +406,7 @@ A működési vázlatok nagy részét online raktam össze a [TinkerCad](https:/
 
 [Távirányított műküdés](https://www.facebook.com/messenger_media/?thread_id=100004645952520&attachment_id=456852132558725&message_id=mid.%24cAABa9CVl3AiEPPaVYF-C7Cs3AM5L)
 
-[Automatikus működés](https://www.facebook.com/messenger_media/?thread_id=100004645952520&attachment_id=311577834206799&message_id=mid.%24cAABa9CVl3AiEPPY83V-C7CscKpNa)
+[Automatikus működés](https://youtu.be/yOhbuZDjphs)
 
 </details>
 
