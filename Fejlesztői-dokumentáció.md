@@ -414,7 +414,11 @@ A videók minőségéért előre is elnézést kérek.
 
 </details>
 
+## Források
 
+[Szervo vezérlés](https://youtu.be/TkA2LJctU1c?list=LL)
+[Bluetooth-os irányítás](https://youtu.be/dZmM_bcPicc?list=LL)
+[Bluetooth modul alapok](https://youtu.be/dZmM_bcPicc?list=LL)
 
 
 ## Szerző:
